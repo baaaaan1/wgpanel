@@ -1,0 +1,11 @@
+WGPANEL_LISTEN=127.0.0.1:8080
+
+WGPANEL_DB=./wgpanel.db
+
+WGPANEL_POOL_CIDR=10.7.0.0/24 (default)
+
+WGPANEL_POOL_START=10.7.0.2 (default)
+
+WGPANEL_POOL_END=10.7.0.10 (default)
+
+WGPANEL_ADMIN_TOKEN= (optional, Bearer token; kalau kosong, auth middleware skip)
